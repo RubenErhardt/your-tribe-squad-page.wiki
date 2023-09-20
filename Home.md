@@ -1,4 +1,4 @@
-<img width="100" alt="Screenshot 2023-09-15 at 09 49 06 4" src="https://github.com/RubenErhardt/your-tribe-squad-page/assets/25478764/3e961207-f6d8-4089-a80d-4da66d26491c"> 
+<img width="500" alt="Screenshot 2023-09-15 at 09 49 06 4" src="https://github.com/RubenErhardt/your-tribe-squad-page/assets/25478764/3e961207-f6d8-4089-a80d-4da66d26491c"> 
 
 
 ![download](https://github.com/RubenErhardt/your-tribe-squad-page/assets/144007147/f4918e2a-e7b5-4420-96f8-0779a7272c6c)
