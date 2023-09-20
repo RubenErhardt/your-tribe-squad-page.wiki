@@ -1,1 +1,1 @@
-Hallo
+Dit is de opdracht your-tribe-squad-page. Ons groepje: Ryan, Wingsan en Ruben hebben hier aangewerkt. We hebben gebruik gemaakt van HTLM,CSS en Javascript. 
