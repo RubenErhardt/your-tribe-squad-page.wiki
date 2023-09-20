@@ -7,14 +7,15 @@ Daarna hebben we de foto's uit het basis model verwijderd en één van onze eige
 
 <img width="508" alt="image" src="https://github.com/RubenErhardt/your-tribe-squad-page/assets/144009709/79ec30a4-e80f-47eb-9efb-ae0faa4b022b">
 
-Omdat de swipe hartjes te licht van kleur waren/geen goed contrast hadden, hebben wij deze veranderd naar een andere kleur.
+Omdat de swipe hartjes te licht van kleur waren/geen goed contrast hadden, hebben wij deze veranderd naar een andere kleur met CSS.
+<img width="457" alt="Scherm­afbeelding 2023-09-20 om 11 54 52" src="https://github.com/RubenErhardt/your-tribe-squad-page/assets/144009709/d7a2aa29-c60e-4fdf-a560-30d01c043c61">
 
-Ons design had ook een filteroptie, dit had onze basis model niet, dus deze hebben we ook zelf toegevoegd.
-   
-<img width="753" alt="Scherm­afbeelding 2023-09-20 om 11 30 49" src="https://github.com/RubenErhardt/your-tribe-squad-page/assets/144009709/8db342e8-1b49-4352-929c-9f7f5af015f2">
+Ons design had ook een filteroptie, dit had onze basis model niet, dus deze hebben we ook zelf toegevoegd.  
+<img width="509" alt="Scherm­afbeelding 2023-09-20 om 11 49 00" src="https://github.com/RubenErhardt/your-tribe-squad-page/assets/144009709/e7f94542-4bb2-43be-bade-5e06f32489e6">
 
 
 Bij het swipen naar rechts is het de bedoeling dat er een visitekaartje van de desbetreffende persoon in een nieuwe tab wordt geopend. Dit hebben we eerst als test toegevoegd in Javascript. Dat is goed gegaan, dus we hebben vervolgens de rest van de foto's en linkjes toevoegen.
+<img width="414" alt="Scherm­afbeelding 2023-09-20 om 11 46 07" src="https://github.com/RubenErhardt/your-tribe-squad-page/assets/144009709/ace600d5-957b-4477-963b-5a8668ae8518">
 
 <img width="570" alt="Scherm­afbeelding 2023-09-20 om 11 29 24" src="https://github.com/RubenErhardt/your-tribe-squad-page/assets/144009709/6c2766de-b42d-4f6f-b852-12e55e543c36">
 
