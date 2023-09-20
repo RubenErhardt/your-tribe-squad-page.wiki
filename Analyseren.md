@@ -1,5 +1,19 @@
-Deze pagina gaat over de eerste stap van de Dev-lifecycle.
-De eerste dag van de opdracht moesten we een Teamcanvas maken met ons team. Hij staat 
+Deze pagina gaat over de eerste stap van de **Dev-lifecycle**.
+De eerste dag van de opdracht moesten we een **Teamcanvas** maken met ons team. De canvas staat hieronder.
+Vervolgens moest de hele squad hun persoonlijke visite-kaartje toevoegen in Miro. Nu konden we een goeie indruk krijgen van wat mensen hadden gemaakt. We hebben toen alle overeenkomsten en verschillen opgeschreven.
+
+Verschillen:
+
+* Veel verschillende structuren
+* Je kan veel kaartjes onderscheiden qua complexiteit.
+* De kleuren
+
+Overeenkomsten:
+
+* Gebruik van naam
+* Gebruik van foto
+* Leeftijd staat er vaak ook bij
+
 
 
 
