@@ -5,7 +5,8 @@ Vanuit hier hebben we verder gewerkt en steeds kleine aanpassingen gemaakt om he
 Als eerst hebben we van alle studenten van squad D een foto online geüpload.
 Daarna hebben we de foto's uit het basis model verwijderd en één van onze eigen foto's met de leeftijd er in toegevoegd als eerste test.
 
-<img width="508" alt="image" src="https://github.com/RubenErhardt/your-tribe-squad-page/assets/144009709/79ec30a4-e80f-47eb-9efb-ae0faa4b022b">
+<img width="708" alt="Scherm­afbeelding 2023-09-20 om 11 59 37" src="https://github.com/RubenErhardt/your-tribe-squad-page/assets/144009709/5bcfbacd-7373-4eb9-9364-8c5f0dd05f29">
+
 
 Omdat de swipe hartjes te licht van kleur waren/geen goed contrast hadden, hebben wij deze veranderd naar een andere kleur met CSS.
 <img width="457" alt="Scherm­afbeelding 2023-09-20 om 11 54 52" src="https://github.com/RubenErhardt/your-tribe-squad-page/assets/144009709/d7a2aa29-c60e-4fdf-a560-30d01c043c61">
