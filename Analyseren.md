@@ -17,7 +17,7 @@ Vervolgens moest de hele squad hun persoonlijke visite-kaartje toevoegen in Miro
 Na deze opdracht moest iedereen 10 foto's toevoegen van een overzichtspagina in Miro.
 
 Daarna zijn we individueel 8 schetsen gaan maken en hebben we er van iedereen uit het groepje één uitgekozen.
-Deze gekozen testen kan je vinden op 
+Deze gekozen testen kan je vinden op de subpagina **"Ontwerpen"**.
 
 
 
