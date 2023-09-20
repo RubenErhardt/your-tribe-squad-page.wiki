@@ -2,18 +2,22 @@ Deze pagina gaat over de eerste stap van de **Dev-lifecycle**.
 De eerste dag van de opdracht moesten we een **Teamcanvas** maken met ons team. De canvas staat hieronder.
 Vervolgens moest de hele squad hun persoonlijke visite-kaartje toevoegen in Miro. Nu konden we een goeie indruk krijgen van wat mensen hadden gemaakt. We hebben toen alle overeenkomsten en verschillen opgeschreven.
 
-Verschillen:
+**Verschillen:**
 
 * Veel verschillende structuren
 * Je kan veel kaartjes onderscheiden qua complexiteit.
 * De kleuren
 
-Overeenkomsten:
+**Overeenkomsten:**
 
 * Gebruik van naam
 * Gebruik van foto
 * Leeftijd staat er vaak ook bij
 
+Na deze opdracht moest iedereen 10 foto's toevoegen van een overzichtspagina in Miro.
+
+Daarna zijn we individueel 8 schetsen gaan maken en hebben we er van iedereen uit het groepje één uitgekozen.
+Deze gekozen testen kan je vinden op 
 
 
 
