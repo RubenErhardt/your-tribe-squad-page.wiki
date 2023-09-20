@@ -30,5 +30,7 @@ Deze gekozen testen kan je vinden op de subpagina **"Ontwerpen"**.
 
 
 
+
 <img width="484" alt="Screenshot 2023-09-20 at 10 21 17" src="https://github.com/RubenErhardt/your-tribe-squad-page/assets/25478764/cdb90411-7ae3-429d-9482-4e7568a0da37">
 <img width="484" alt="Screenshot 2023-09-20 at 10 20 31" src="https://github.com/RubenErhardt/your-tribe-squad-page/assets/25478764/18d00c66-cbe0-459d-8d17-b66648cbb313">
+<img width="484 alt="Screenshot 2023-09-15 at 09 49 06 4" src="https://github.com/RubenErhardt/your-tribe-squad-page/assets/25478764/e752f1e1-e6bc-43f3-8b5c-0d50bd6e6897">
