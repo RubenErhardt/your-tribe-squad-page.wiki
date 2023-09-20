@@ -16,8 +16,6 @@ Ons design had ook een filteroptie, dit had onze basis model niet, dus deze hebb
 
 Bij het swipen naar rechts is het de bedoeling dat er een visitekaartje van de desbetreffende persoon in een nieuwe tab wordt geopend. Dit hebben we eerst als test toegevoegd in Javascript. Dat is goed gegaan, dus we hebben vervolgens de rest van de foto's en linkjes toevoegen.
 
-<img width="753" alt="Scherm­afbeelding 2023-09-20 om 11 30 49" src="https://github.com/RubenErhardt/your-tribe-squad-page/assets/144009709/6533d4e4-debf-4a5a-a5bf-f6eabcc408e7">
-
 <img width="570" alt="Scherm­afbeelding 2023-09-20 om 11 29 24" src="https://github.com/RubenErhardt/your-tribe-squad-page/assets/144009709/6c2766de-b42d-4f6f-b852-12e55e543c36">
 
 
