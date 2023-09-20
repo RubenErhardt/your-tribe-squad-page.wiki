@@ -2,7 +2,8 @@ Wij hebben eerst alle drie, 8 schetsen gemaakt.
 
 Hierna lieten we iedereen stemmen, welke vonden wij het beste van elk individueel persoon. 
 Er bleven toen 3 schetsen over. Dat waren deze: 
-<img width="200" src="https://github.com/RubenErhardt/your-tribe-squad-page/assets/144007147/ec260f3f-5215-4ac3-b66f-0fab8f1d2fe2">
+
+<img width="200" src="https://github.com/RubenErhardt/your-tribe-squad-page/assets/144007147/e2edf382-5577-4bce-bc87-be906e41aa61">
 
 
 
